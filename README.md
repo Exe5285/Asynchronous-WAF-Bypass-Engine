@@ -1,4 +1,4 @@
-# Asynchronous WAF Bypass Engine
+# High-speed asynchronous Python data pipeline demonstrating advanced TLS and HTTP request handling.
 
 A high-speed, asynchronous Python data extraction engine designed to bypass enterprise-grade Web Application Firewalls (WAFs) like Cloudflare using advanced TLS fingerprint impersonation.
 
